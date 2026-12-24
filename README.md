@@ -54,5 +54,6 @@ Business development and marketing professional with a Computer Science (Network
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-fouadxmarketing%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fouadxmarketing@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B60_18--903_7593-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/60189037593)
 
 </div>
