@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Fouad 👋
 
-<!--
-**fouadmahmoud12345/fouadmahmoud12345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science (Network & Security) student at Universiti Teknologi Malaysia, building things at the intersection of tech and business.
 
-Here are some ideas to get you started:
+- 🎓 B.CS (Network & Security) student @ Universiti Teknologi Malaysia — Johor Bahru, Malaysia
+- 🚀 Founder @ Verdaux Studio — a web & app development studio
+- 🥤 Co-founder @ Pure Plate — a healthy F&B brand
+- 🌐 Overseas Local Business Manager @ Kunvela (B2B sourcing platform)
+- 🔐 Coursework in internetworking, cryptography, embedded systems & robotics
+- 📈 Background in business development, marketing and sales
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working on
+- Client web & app projects through Verdaux Studio
+- Coursework projects in networking (Packet Tracer / OSPF), embedded systems (Arduino) and robotics
+
+### Reach me
+- 📧 fouadxmarketing@gmail.com
