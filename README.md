@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1F12,100:000000&height=180&section=header&text=Fouad%20Mahmoud&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Business%20Development%20and%20AI%20Engineering&descAlignY=55&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1C1F1D,100:3B4A38&height=180&section=header&text=Fouad%20Mahmoud&fontSize=42&fontColor=E8E8E3&animation=fadeIn&fontAlignY=35&desc=Business%20Development%20and%20AI%20Engineering&descAlignY=55&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=3FA66B&center=true&vCenter=true&width=700&lines=Project+Executive;Business+Development+%26+Marketing;AI+Engineer;CS+(Network+%26+Security)+Student+%40+UTM)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=8FA888&center=true&vCenter=true&width=700&lines=Project+Executive;Business+Development+%26+Marketing;AI+Engineer;CS+(Network+%26+Security)+Student+%40+UTM)](https://git.io/typing-svg)
 
 </div>
 
@@ -20,16 +20,16 @@ Business development and marketing professional with a Computer Science (Network
 ### Skills & Tools
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1F12?style=for-the-badge&logo=typescript&logoColor=ffffff)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1F12?style=for-the-badge&logo=javascript&logoColor=ffffff)
-![HTML5](https://img.shields.io/badge/HTML5-0D1F12?style=for-the-badge&logo=html5&logoColor=ffffff)
-![React](https://img.shields.io/badge/React-0D1F12?style=for-the-badge&logo=react&logoColor=ffffff)
-![Vite](https://img.shields.io/badge/Vite-0D1F12?style=for-the-badge&logo=vite&logoColor=ffffff)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1F12?style=for-the-badge&logo=tailwindcss&logoColor=ffffff)
-![Git](https://img.shields.io/badge/Git-0D1F12?style=for-the-badge&logo=git&logoColor=ffffff)
-![Linux](https://img.shields.io/badge/Linux-0D1F12?style=for-the-badge&logo=linux&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1F12?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff)
-![Figma](https://img.shields.io/badge/Figma-0D1F12?style=for-the-badge&logo=figma&logoColor=ffffff)
+![TypeScript](https://img.shields.io/badge/TypeScript-1C1F1D?style=for-the-badge&logo=typescript&logoColor=E8E8E3)
+![JavaScript](https://img.shields.io/badge/JavaScript-1C1F1D?style=for-the-badge&logo=javascript&logoColor=E8E8E3)
+![HTML5](https://img.shields.io/badge/HTML5-1C1F1D?style=for-the-badge&logo=html5&logoColor=E8E8E3)
+![React](https://img.shields.io/badge/React-1C1F1D?style=for-the-badge&logo=react&logoColor=E8E8E3)
+![Vite](https://img.shields.io/badge/Vite-1C1F1D?style=for-the-badge&logo=vite&logoColor=E8E8E3)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1C1F1D?style=for-the-badge&logo=tailwindcss&logoColor=E8E8E3)
+![Git](https://img.shields.io/badge/Git-1C1F1D?style=for-the-badge&logo=git&logoColor=E8E8E3)
+![Linux](https://img.shields.io/badge/Linux-1C1F1D?style=for-the-badge&logo=linux&logoColor=E8E8E3)
+![VS Code](https://img.shields.io/badge/VS_Code-1C1F1D?style=for-the-badge&logo=visualstudiocode&logoColor=E8E8E3)
+![Figma](https://img.shields.io/badge/Figma-1C1F1D?style=for-the-badge&logo=figma&logoColor=E8E8E3)
 
 </div>
 
@@ -53,7 +53,7 @@ Business development and marketing professional with a Computer Science (Network
 ### Contact
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-fouadxmarketing%40gmail.com-0D1F12?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:fouadxmarketing@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B60_18--903_7593-0D1F12?style=for-the-badge&logo=whatsapp&logoColor=ffffff)](https://wa.me/60189037593)
+[![Email](https://img.shields.io/badge/Email-fouadxmarketing%40gmail.com-1C1F1D?style=for-the-badge&logo=gmail&logoColor=E8E8E3)](mailto:fouadxmarketing@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B60_18--903_7593-1C1F1D?style=for-the-badge&logo=whatsapp&logoColor=E8E8E3)](https://wa.me/60189037593)
 
 </div>
