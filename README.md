@@ -1,17 +1,19 @@
-## Hi, I'm Fouad 👋
+<div align="center">
 
-**Project Executive & AI Engineer** — Computer Science (Network & Security) student at Universiti Teknologi Malaysia. I love exploring networking technologies 🔐 and building with AI 🤖.
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Fouad%20Mahmoud&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Project%20Executive%20%26%20AI%20Engineer&descAlignY=55&descSize=18)
 
-### 🤔 More About Me:
-- 🎓 Undergraduate student in Network & Security at UTM
-- 🤖 Exploring AI engineering — working with LLM APIs and applied AI tooling
-- 🔐 Interested in networking, routing/switching and system security
-- 📋 Project Executive background (OTG Lab, Singapore) — project coordination and delivery
-- 🧰 Most of my projects are available on GitHub
-- 💬 Ask me about networking, AI tooling or project management; I'm happy to help
-- 📩 Feel free to email me at fouadxmarketing@gmail.com
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Project+Executive;AI+Engineer;CS+(Network+%26+Security)+Student+%40+UTM)](https://git.io/typing-svg)
 
-### 🛠 Languages and Tools:
+</div>
+
+### Focus Areas
+- AI engineering — LLM APIs and applied AI tooling
+- Networking, routing & switching, and system security
+- Project coordination and delivery
+
+### Skills & Tools
+<div align="center">
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -23,15 +25,24 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-### 📜 Certifications
+</div>
+
+### Certifications
 - Google Project Management Professional — Coursera (2026)
 - Claude 101 — Anthropic Academy (2026)
 - Claude API Fundamentals — Anthropic Academy (2026)
 
-### 📚 Coursework (UTM)
+### Coursework (UTM)
 - Internetworking Technology — OSPF, ACLs, router hardening (Cisco Packet Tracer)
 - Embedded Systems — Arduino programming & interfacing
 - Microprocessor — ARM Cortex-M4 Assembly
 - Cryptography
 - Robotics
 - Mechatronics System Design
+
+### Contact
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-fouadxmarketing%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fouadxmarketing@gmail.com)
+
+</div>
