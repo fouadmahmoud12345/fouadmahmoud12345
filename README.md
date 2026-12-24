@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Fouad%20Mahmoud&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Project%20Executive%20%26%20AI%20Engineer&descAlignY=55&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Fouad%20Mahmoud&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Project%20Executive%20and%20AI%20Engineer&descAlignY=55&descSize=18)AlignY=35&desc=Project%20Executive%20%26%20AI%20Engineer&descAlignY=55&descSize=18)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Project+Executive;AI+Engineer;CS+(Network+%26+Security)+Student+%40+UTM)](https://git.io/typing-svg)
 
