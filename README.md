@@ -10,7 +10,6 @@
 Business development and marketing professional with a Computer Science (Network & Security) degree in progress at Universiti Teknologi Malaysia. Experienced in outbound sales, client management and project delivery across Egypt, Malaysia and Singapore, with hands-on skills in AI tooling and web development.
 
 ### Experience
-- **Verdaux Studio** — Founder & CEO (2025 – Present) — web & app agency; sales, client management and delivery
 - **OTG Lab**, Singapore — Project Executive (Trainee) (2026) — managed 4+ concurrent client projects end to end
 - **Pure Plate** — Co-Founder (2023 – 2026) — healthy F&B brand; marketing campaigns and customer operations
 - **Concentrix**, Egypt — Outbound Sales Representative (2022)
